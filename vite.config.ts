@@ -6,8 +6,8 @@ import { APP_CONFIG } from "./src/lib/appConfig";
 
 export default defineConfig(({ mode }) => {
   const env = loadEnv(mode, process.cwd(), "VITE_");
-  const base = env.VITE_BASE_PATH?.trim() || "/";
-  if (!/^\/(?:[a-zA-Z0-9._-]+\/)*$/.test(base) || base.split("/").some((part) => part === "." || part === "..")) {
+  const base = env.VITE_BASE_PATH?.trim() || "./";
+  if (base !== "./" && (!/^\/(?:[a-zA-Z0-9._-]+\/)*$/.test(base) || base.split("/").some((part) => part === "." || part === ".."))) {
     throw new Error("VITE_BASE_PATH must be / or a path such as /your-repo/.");
   }
   return {
@@ -26,8 +26,8 @@ export default defineConfig(({ mode }) => {
           start_url: "./",
           scope: "./",
           display: "standalone",
-          theme_color: "#f7f9fd",
-          background_color: "#f7f9fd",
+          theme_color: "#101714",
+          background_color: "#101714",
           icons: [
             { src: "pwa-192.png", sizes: "192x192", type: "image/png", purpose: "any" },
             { src: "pwa-512.png", sizes: "512x512", type: "image/png", purpose: "any" },

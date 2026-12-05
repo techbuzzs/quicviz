@@ -9,10 +9,11 @@ export const themes = {
 export type Theme = keyof typeof themes;
 
 export const APP_CONFIG = {
-  APP_ID: "starter",
-  APP_SLUG: "focus-planner",
-  APP_NAME: "Focus Planner",
-  APP_SHORT_NAME: "Focus",
-  APP_TAGLINE: "Plan your focus time and breaks in one place.",
-  DEFAULT_THEME: "paper-light" as Theme,
+  APP_ID: "32",
+  APP_SLUG: "quicviz",
+  APP_NAME: "TCP vs. QUIC Latency Visualizer",
+  APP_SHORT_NAME: "QUIC Viz",
+  APP_TAGLINE: "Compare modeled TCP plus TLS and QUIC handshake timing and stream delivery.",
+  CATEGORY: "dev",
+  DEFAULT_THEME: "terminal-dark" as Theme,
 };

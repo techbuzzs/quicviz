@@ -11,8 +11,6 @@ export function initializeSeo() {
   document.querySelector('meta[name="description"]')?.setAttribute("content", APP_CONFIG.APP_TAGLINE);
   document.querySelector('meta[property="og:title"]')?.setAttribute("content", APP_CONFIG.APP_NAME);
   document.querySelector('meta[property="og:description"]')?.setAttribute("content", APP_CONFIG.APP_TAGLINE);
-  const base = new URL(import.meta.env.BASE_URL, window.location.origin);
-  document.querySelector('meta[property="og:image"]')?.setAttribute("content", new URL("og-card.png", base).href);
   setCanonical(window.location.href);
 
   return loadRegistry().then((apps) => {

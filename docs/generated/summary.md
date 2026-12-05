@@ -18,3 +18,8 @@
 - Document static hosting and Android setup, provide a registry entry example, and add a manual GitHub Pages workflow.
 - Verified source-map-free root and subpath builds, the browser's JSON round trip, offline calculation after stopping the preview server, and Capacitor Android scaffolding and sync. The Android package ID uses a letter-led segment so Capacitor accepts it.
 - Scoped patched transitive dependencies to Capacitor CLI and Workbox. Verified npm audit reported zero vulnerabilities.
+
+## feat: build quicviz
+
+- Implement TCP vs. QUIC Latency Visualizer in the solo chassis with client-side execution and state portability.
+- Verify the TypeScript production build and PWA output.

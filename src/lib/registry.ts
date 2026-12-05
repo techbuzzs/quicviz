@@ -1,6 +1,6 @@
 import { APP_CONFIG } from "./appConfig";
 
-export const hubUrl = "https://apps.004044.xyz";
+export const hubUrl = "https://0040444.xyz";
 const cacheKey = "004044:registry:v1";
 const cacheAge = 5 * 60 * 1000;
 
