@@ -23,3 +23,7 @@
 
 - Implement TCP vs. QUIC Latency Visualizer in the solo chassis with client-side execution and state portability.
 - Verify the TypeScript production build and PWA output.
+
+## feat: link the independent tool mirrors
+
+- Add reciprocal links between the Cloudflare Worker and Vercel copies.

@@ -7,6 +7,9 @@ import type { RegistryApp } from "../lib/registry";
 export default function NetworkFooter({ apps }: { apps: RegistryApp[] }) {
   const [dialog, setDialog] = useState<"support" | "legal" | null>(null);
   const live = launchableApps(apps).filter((app) => app.status === "live");
+  const mirrorUrl = window.location.hostname.endsWith(".0040444.xyz")
+    ? "https://quicviz.004044.xyz/"
+    : "https://quicviz.0040444.xyz/";
   const close = () => setDialog(null);
 
   function randomApp() {
@@ -24,6 +27,7 @@ export default function NetworkFooter({ apps }: { apps: RegistryApp[] }) {
           </button>
           <button type="button" onClick={() => setDialog("support")}><Heart size={16} aria-hidden="true" /> Support</button>
           <button type="button" onClick={() => setDialog("legal")}>Terms & privacy</button>
+          <a href={mirrorUrl}>Mirror: {new URL(mirrorUrl).hostname}</a>
         </div>
       </div>
       {dialog === "support" && <SupportModal onClose={close} />}
